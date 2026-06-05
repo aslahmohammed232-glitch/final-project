@@ -1,0 +1,43 @@
+.hero-section{
+    padding-top: 80px;
+}
+.eee{
+    font-family: monospace;
+
+ text-align: center;
+    font-size: 600%;
+  
+      color: red;
+    letter-spacing: 3px;
+      -webkit-text-stroke: 1px white;
+
+    text-shadow:
+    0 0 10px red,
+    0 0 20px red;
+
+}
+.carousel-inner{
+
+    width: 500px;
+    margin-left: 700px;
+}
+.err{
+    background-color: rgb(146, 129, 108);
+}
+
+.ooo{
+        font-size:300px;
+    margin-left: 50px;
+    font-family: "Bebas Neue", sans-serif;
+      color: red;
+    letter-spacing: 3px;
+      -webkit-text-stroke: 1px white;
+
+    text-shadow:
+    0 0 10px red,
+    0 0 20px red;
+
+
+}
+
+

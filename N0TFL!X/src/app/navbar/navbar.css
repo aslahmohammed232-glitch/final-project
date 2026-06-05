@@ -1,0 +1,49 @@
+.navbar{
+    background: rgba(0,0,0,0.15);
+
+    backdrop-filter: blur(10px);
+
+    border-bottom: 1px solid rgba(255,0,60,0.4);
+
+    position: fixed;
+
+    width: 100%;
+
+    z-index: 1000;
+   
+    transition: transform 0.4s ease;
+}
+
+.navbar-hidden{
+    transform: translateY(-100%);
+
+}
+
+.navbar-brand{
+    color: #ff003c ;
+
+    font-size: 35px;
+
+    letter-spacing: 2px;
+
+    text-shadow:
+    0 0 10px #ff003c,
+    0 0 20px #ff003c;
+}
+.nav-link{
+    color: white ;
+}
+
+.nav-link:hover{
+    color: #ff003c ;
+}
+.btn-outline-success{
+    border-color: #ff003c;
+    color: #ff003c;
+}
+
+.btn-outline-success:hover{
+    background-color: #ff003c;
+    color: black;
+}
+

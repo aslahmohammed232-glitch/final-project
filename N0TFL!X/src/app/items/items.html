@@ -1,0 +1,17 @@
+<div class="wow">
+<br><br><br><br><br>
+
+
+<div class="container text-center">
+    <div class="row">
+        @for (item of data; track item.name) {
+        <div class="col">
+            <app-itemcard [item]="item"></app-itemcard>
+        </div>
+        } @empty {
+
+        <li>There are no items.</li>
+        }
+    </div>
+</div>
+</div>

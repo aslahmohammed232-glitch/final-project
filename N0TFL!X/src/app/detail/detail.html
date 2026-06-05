@@ -1,0 +1,37 @@
+<div class="detail-layout" *ngIf="product">
+
+  <div class="left-side">
+    <h1>{{ product.name }}</h1>
+
+    <img class="poster" [src]="product.image?.original" alt="show poster">
+
+    <h4>⭐ Rating: {{ product.rating?.average || 'N/A' }}</h4>
+    <h4>🌍 Language: {{ product.language }}</h4>
+
+    <h4>🎭 Genres:</h4>
+    <span class="genre" *ngFor="let genre of product.genres">
+      {{ genre }}
+    </span>
+
+    <h4>
+      📺 Status:
+      <span
+        [class.running]="product.status === 'Running'"
+        [class.ended]="product.status === 'Ended'"
+        [class.unknown]="product.status !== 'Running' && product.status !== 'Ended'"
+      >
+        {{ product.status }}
+      </span>
+    </h4>
+
+    <h4>⏱ Runtime: {{ product.runtime || 'Unknown' }} min</h4>
+    <h4>📅 Premiered: {{ product.premiered || 'Unknown' }}</h4>
+    <h4>🌐 Network: {{ product.network?.name || 'Unknown' }}</h4>
+  </div>
+
+  <div class="right-side">
+    <h2>Overview</h2>
+    <div class="summary" [innerHTML]="product.summary"></div>
+  </div>
+
+</div>

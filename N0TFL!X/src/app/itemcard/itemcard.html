@@ -1,0 +1,29 @@
+<div class="wow">
+  <div class="card">
+
+    <img [src]="item.image?.medium" class="card-img-top" alt="movie image">
+
+    <div class="card-body">
+
+      <h5 class="card-title">
+        {{ item.name }}
+      </h5>
+
+      <p class="card-text">
+        Rating: {{ item.rating?.average || 'N/A' }}
+      </p>
+
+      <h6>
+        {{ item.genres?.join(', ') }}
+      </h6>
+
+      <a
+        class="btn btn-primary"
+        [routerLink]="['/detail', item.id]"
+      >
+        view detail
+      </a>
+
+    </div>
+  </div>
+</div>
